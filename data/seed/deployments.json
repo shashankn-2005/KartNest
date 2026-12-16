@@ -1,0 +1,23 @@
+[
+  {
+    "deployment_id": "DEP-001",
+    "service": "checkout-service",
+    "version": "3.9.2",
+    "deployed_at": "2026-12-16T00:39:00Z",
+    "owner": "commerce-team"
+  },
+  {
+    "deployment_id": "DEP-002",
+    "service": "payment-gateway",
+    "version": "5.3.0",
+    "deployed_at": "2026-12-16T04:19:00Z",
+    "owner": "payments-team"
+  },
+  {
+    "deployment_id": "DEP-003",
+    "service": "order-tracking",
+    "version": "2.4.1",
+    "deployed_at": "2026-12-16T01:49:00Z",
+    "owner": "logistics-team"
+  }
+]

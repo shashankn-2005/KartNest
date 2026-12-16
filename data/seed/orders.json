@@ -1,0 +1,240 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_id": "C100",
+    "category": "accessories",
+    "items": [
+      {
+        "name": "Fast Charger 30W",
+        "qty": 1
+      }
+    ],
+    "price": 1299,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-12-09T05:49:00Z",
+    "delivery_date": "2026-12-13T05:49:00Z",
+    "warranty_end_date": "2027-06-11T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_id": "C101",
+    "category": "electronics",
+    "items": [
+      {
+        "name": "Wireless Headphones H5",
+        "qty": 1
+      }
+    ],
+    "price": 3499,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2025-09-13T05:49:00Z",
+    "delivery_date": "2025-09-17T05:49:00Z",
+    "warranty_end_date": "2026-09-12T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_id": "C102",
+    "category": "electronics",
+    "items": [
+      {
+        "name": "Laptop Air 14",
+        "qty": 1
+      }
+    ],
+    "price": 48999,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-12-06T05:49:00Z",
+    "delivery_date": "2026-12-10T05:49:00Z",
+    "warranty_end_date": "2027-12-05T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-2000",
+    "customer_id": "C103",
+    "category": "electronics",
+    "items": [
+      {
+        "name": "Smartphone X2",
+        "qty": 1
+      }
+    ],
+    "price": 18999,
+    "payment_status": "failed",
+    "delivery_status": "not_shipped",
+    "placed_at": "2026-12-16T04:29:00Z",
+    "delivery_date": null,
+    "warranty_end_date": null
+  },
+  {
+    "order_id": "ORD-2001",
+    "customer_id": "C104",
+    "category": "accessories",
+    "items": [
+      {
+        "name": "Phone Case Pro",
+        "qty": 1
+      }
+    ],
+    "price": 499,
+    "payment_status": "failed",
+    "delivery_status": "not_shipped",
+    "placed_at": "2026-12-16T04:34:00Z",
+    "delivery_date": null,
+    "warranty_end_date": null
+  },
+  {
+    "order_id": "ORD-2002",
+    "customer_id": "C105",
+    "category": "electronics",
+    "items": [
+      {
+        "name": "Smartphone X2",
+        "qty": 1
+      }
+    ],
+    "price": 18999,
+    "payment_status": "failed",
+    "delivery_status": "not_shipped",
+    "placed_at": "2026-12-16T04:39:00Z",
+    "delivery_date": null,
+    "warranty_end_date": null
+  },
+  {
+    "order_id": "ORD-2003",
+    "customer_id": "C106",
+    "category": "electronics",
+    "items": [
+      {
+        "name": "Smartphone X2",
+        "qty": 1
+      }
+    ],
+    "price": 18999,
+    "payment_status": "failed",
+    "delivery_status": "not_shipped",
+    "placed_at": "2026-12-16T04:44:00Z",
+    "delivery_date": null,
+    "warranty_end_date": null
+  },
+  {
+    "order_id": "ORD-2004",
+    "customer_id": "C107",
+    "category": "electronics",
+    "items": [
+      {
+        "name": "Smartphone X2",
+        "qty": 1
+      }
+    ],
+    "price": 18999,
+    "payment_status": "failed",
+    "delivery_status": "not_shipped",
+    "placed_at": "2026-12-16T04:49:00Z",
+    "delivery_date": null,
+    "warranty_end_date": null
+  },
+  {
+    "order_id": "ORD-3001",
+    "customer_id": "C100",
+    "category": "appliances",
+    "items": [
+      {
+        "name": "Mixer Grinder 750W",
+        "qty": 1
+      }
+    ],
+    "price": 3299,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-07-20T05:49:00Z",
+    "delivery_date": "2026-07-24T05:49:00Z",
+    "warranty_end_date": "2028-07-13T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-3002",
+    "customer_id": "C106",
+    "category": "appliances",
+    "items": [
+      {
+        "name": "Microwave 25L",
+        "qty": 1
+      }
+    ],
+    "price": 8999,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-10-15T05:49:00Z",
+    "delivery_date": "2026-10-19T05:49:00Z",
+    "warranty_end_date": "2028-10-08T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-3003",
+    "customer_id": "C104",
+    "category": "home",
+    "items": [
+      {
+        "name": "Bedsheet Set",
+        "qty": 1
+      }
+    ],
+    "price": 1499,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-12-09T05:49:00Z",
+    "delivery_date": "2026-12-13T05:49:00Z",
+    "warranty_end_date": "2027-06-11T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-3004",
+    "customer_id": "C106",
+    "category": "appliances",
+    "items": [
+      {
+        "name": "Microwave 25L",
+        "qty": 1
+      }
+    ],
+    "price": 8999,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-09-14T05:49:00Z",
+    "delivery_date": "2026-09-18T05:49:00Z",
+    "warranty_end_date": "2028-09-07T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-3005",
+    "customer_id": "C103",
+    "category": "accessories",
+    "items": [
+      {
+        "name": "Phone Case Pro",
+        "qty": 1
+      }
+    ],
+    "price": 499,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-05-29T05:49:00Z",
+    "delivery_date": "2026-06-02T05:49:00Z",
+    "warranty_end_date": "2026-11-29T05:49:00Z"
+  },
+  {
+    "order_id": "ORD-3006",
+    "customer_id": "C101",
+    "category": "accessories",
+    "items": [
+      {
+        "name": "Phone Case Pro",
+        "qty": 1
+      }
+    ],
+    "price": 499,
+    "payment_status": "paid",
+    "delivery_status": "delivered",
+    "placed_at": "2026-09-04T05:49:00Z",
+    "delivery_date": "2026-09-08T05:49:00Z",
+    "warranty_end_date": "2027-03-07T05:49:00Z"
+  }
+]

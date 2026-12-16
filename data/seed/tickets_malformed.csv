@@ -1,0 +1,5 @@
+ticket_id,customer_id,channel,text,order_id,created_at
+T-9001,C100,web,Valid ticket row,ORD-1001,2026-12-16T05:49:00Z
+T-9002,C101,web,Unknown order id,ORD-DOES-NOT-EXIST,2026-12-16T05:49:00Z
+T-9003,,web,Missing customer,ORD-1001,2026-12-16T05:49:00Z
+T-9004,C102,web,,ORD-1003,not-a-date

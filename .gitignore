@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# runtime files only; data/seed/ (synthetic seed data) must be committed
+data/app.db
+data/app.db-*
+data/chroma/

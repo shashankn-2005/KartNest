@@ -1,0 +1,42 @@
+[
+  {
+    "customer_id": "C100",
+    "name": "Aarav Nair",
+    "email": "aarav0@example.test"
+  },
+  {
+    "customer_id": "C101",
+    "name": "Diya Sharma",
+    "email": "diya1@example.test"
+  },
+  {
+    "customer_id": "C102",
+    "name": "Karthik Patel",
+    "email": "karthik2@example.test"
+  },
+  {
+    "customer_id": "C103",
+    "name": "Sneha Gowda",
+    "email": "sneha3@example.test"
+  },
+  {
+    "customer_id": "C104",
+    "name": "Rahul Gowda",
+    "email": "rahul4@example.test"
+  },
+  {
+    "customer_id": "C105",
+    "name": "Priya Reddy",
+    "email": "priya5@example.test"
+  },
+  {
+    "customer_id": "C106",
+    "name": "Vikram Nair",
+    "email": "vikram6@example.test"
+  },
+  {
+    "customer_id": "C107",
+    "name": "Ananya Joshi",
+    "email": "ananya7@example.test"
+  }
+]

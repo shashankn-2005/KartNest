@@ -1,0 +1,1500 @@
+[
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-15T23:49:00Z",
+    "error_rate_pct": 1.0,
+    "latency_ms": 236,
+    "requests": 1216
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-15T23:54:00Z",
+    "error_rate_pct": 1.3,
+    "latency_ms": 170,
+    "requests": 998
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-15T23:59:00Z",
+    "error_rate_pct": 1.13,
+    "latency_ms": 126,
+    "requests": 1016
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:04:00Z",
+    "error_rate_pct": 1.2,
+    "latency_ms": 257,
+    "requests": 1337
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:09:00Z",
+    "error_rate_pct": 0.71,
+    "latency_ms": 134,
+    "requests": 1042
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:14:00Z",
+    "error_rate_pct": 0.91,
+    "latency_ms": 236,
+    "requests": 983
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:19:00Z",
+    "error_rate_pct": 0.83,
+    "latency_ms": 149,
+    "requests": 1036
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:24:00Z",
+    "error_rate_pct": 1.13,
+    "latency_ms": 215,
+    "requests": 936
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:29:00Z",
+    "error_rate_pct": 1.05,
+    "latency_ms": 143,
+    "requests": 1273
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:34:00Z",
+    "error_rate_pct": 0.72,
+    "latency_ms": 184,
+    "requests": 1038
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:39:00Z",
+    "error_rate_pct": 1.39,
+    "latency_ms": 209,
+    "requests": 1185
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:44:00Z",
+    "error_rate_pct": 0.7,
+    "latency_ms": 165,
+    "requests": 1293
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:49:00Z",
+    "error_rate_pct": 1.2,
+    "latency_ms": 152,
+    "requests": 916
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:54:00Z",
+    "error_rate_pct": 1.22,
+    "latency_ms": 176,
+    "requests": 933
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T00:59:00Z",
+    "error_rate_pct": 0.69,
+    "latency_ms": 252,
+    "requests": 1348
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:04:00Z",
+    "error_rate_pct": 1.15,
+    "latency_ms": 149,
+    "requests": 1155
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:09:00Z",
+    "error_rate_pct": 0.86,
+    "latency_ms": 248,
+    "requests": 1134
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:14:00Z",
+    "error_rate_pct": 0.63,
+    "latency_ms": 139,
+    "requests": 1281
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:19:00Z",
+    "error_rate_pct": 1.01,
+    "latency_ms": 156,
+    "requests": 1199
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:24:00Z",
+    "error_rate_pct": 0.89,
+    "latency_ms": 201,
+    "requests": 1085
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:29:00Z",
+    "error_rate_pct": 0.7,
+    "latency_ms": 259,
+    "requests": 1160
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:34:00Z",
+    "error_rate_pct": 0.94,
+    "latency_ms": 225,
+    "requests": 1340
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:39:00Z",
+    "error_rate_pct": 0.6,
+    "latency_ms": 207,
+    "requests": 1305
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:44:00Z",
+    "error_rate_pct": 1.11,
+    "latency_ms": 203,
+    "requests": 1097
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:49:00Z",
+    "error_rate_pct": 0.84,
+    "latency_ms": 259,
+    "requests": 1170
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:54:00Z",
+    "error_rate_pct": 0.73,
+    "latency_ms": 197,
+    "requests": 1382
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T01:59:00Z",
+    "error_rate_pct": 0.51,
+    "latency_ms": 220,
+    "requests": 1249
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:04:00Z",
+    "error_rate_pct": 1.3,
+    "latency_ms": 225,
+    "requests": 1293
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:09:00Z",
+    "error_rate_pct": 1.08,
+    "latency_ms": 135,
+    "requests": 1122
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:14:00Z",
+    "error_rate_pct": 0.64,
+    "latency_ms": 120,
+    "requests": 1269
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:19:00Z",
+    "error_rate_pct": 1.29,
+    "latency_ms": 156,
+    "requests": 1156
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:24:00Z",
+    "error_rate_pct": 1.19,
+    "latency_ms": 191,
+    "requests": 954
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:29:00Z",
+    "error_rate_pct": 1.28,
+    "latency_ms": 161,
+    "requests": 1227
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:34:00Z",
+    "error_rate_pct": 0.96,
+    "latency_ms": 147,
+    "requests": 1091
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:39:00Z",
+    "error_rate_pct": 1.19,
+    "latency_ms": 195,
+    "requests": 1298
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:44:00Z",
+    "error_rate_pct": 1.33,
+    "latency_ms": 248,
+    "requests": 1206
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:49:00Z",
+    "error_rate_pct": 0.79,
+    "latency_ms": 122,
+    "requests": 1375
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:54:00Z",
+    "error_rate_pct": 0.83,
+    "latency_ms": 257,
+    "requests": 1313
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T02:59:00Z",
+    "error_rate_pct": 0.78,
+    "latency_ms": 128,
+    "requests": 1349
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:04:00Z",
+    "error_rate_pct": 1.01,
+    "latency_ms": 131,
+    "requests": 1274
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:09:00Z",
+    "error_rate_pct": 0.94,
+    "latency_ms": 129,
+    "requests": 1289
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:14:00Z",
+    "error_rate_pct": 0.98,
+    "latency_ms": 137,
+    "requests": 1237
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:19:00Z",
+    "error_rate_pct": 0.93,
+    "latency_ms": 196,
+    "requests": 1035
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:24:00Z",
+    "error_rate_pct": 0.97,
+    "latency_ms": 204,
+    "requests": 1393
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:29:00Z",
+    "error_rate_pct": 0.69,
+    "latency_ms": 195,
+    "requests": 1273
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:34:00Z",
+    "error_rate_pct": 1.12,
+    "latency_ms": 219,
+    "requests": 1104
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:39:00Z",
+    "error_rate_pct": 1.4,
+    "latency_ms": 210,
+    "requests": 1124
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:44:00Z",
+    "error_rate_pct": 1.31,
+    "latency_ms": 183,
+    "requests": 1026
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:49:00Z",
+    "error_rate_pct": 0.7,
+    "latency_ms": 167,
+    "requests": 1201
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:54:00Z",
+    "error_rate_pct": 1.0,
+    "latency_ms": 202,
+    "requests": 903
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T03:59:00Z",
+    "error_rate_pct": 0.56,
+    "latency_ms": 208,
+    "requests": 1017
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:04:00Z",
+    "error_rate_pct": 0.56,
+    "latency_ms": 124,
+    "requests": 1069
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:09:00Z",
+    "error_rate_pct": 0.56,
+    "latency_ms": 153,
+    "requests": 1242
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:14:00Z",
+    "error_rate_pct": 0.94,
+    "latency_ms": 195,
+    "requests": 1270
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:19:00Z",
+    "error_rate_pct": 1.34,
+    "latency_ms": 199,
+    "requests": 1142
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:24:00Z",
+    "error_rate_pct": 0.72,
+    "latency_ms": 186,
+    "requests": 1108
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:29:00Z",
+    "error_rate_pct": 0.67,
+    "latency_ms": 133,
+    "requests": 1120
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:34:00Z",
+    "error_rate_pct": 0.82,
+    "latency_ms": 177,
+    "requests": 1342
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:39:00Z",
+    "error_rate_pct": 1.16,
+    "latency_ms": 214,
+    "requests": 1230
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:44:00Z",
+    "error_rate_pct": 0.59,
+    "latency_ms": 176,
+    "requests": 1073
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:49:00Z",
+    "error_rate_pct": 1.22,
+    "latency_ms": 135,
+    "requests": 998
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:54:00Z",
+    "error_rate_pct": 0.67,
+    "latency_ms": 182,
+    "requests": 1116
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T04:59:00Z",
+    "error_rate_pct": 0.67,
+    "latency_ms": 184,
+    "requests": 1347
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:04:00Z",
+    "error_rate_pct": 1.33,
+    "latency_ms": 182,
+    "requests": 1341
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:09:00Z",
+    "error_rate_pct": 1.27,
+    "latency_ms": 133,
+    "requests": 1233
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:14:00Z",
+    "error_rate_pct": 1.4,
+    "latency_ms": 237,
+    "requests": 1396
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:19:00Z",
+    "error_rate_pct": 0.58,
+    "latency_ms": 225,
+    "requests": 1021
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:24:00Z",
+    "error_rate_pct": 0.65,
+    "latency_ms": 187,
+    "requests": 1009
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:29:00Z",
+    "error_rate_pct": 1.28,
+    "latency_ms": 246,
+    "requests": 984
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:34:00Z",
+    "error_rate_pct": 0.84,
+    "latency_ms": 257,
+    "requests": 1035
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:39:00Z",
+    "error_rate_pct": 1.33,
+    "latency_ms": 229,
+    "requests": 1046
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:44:00Z",
+    "error_rate_pct": 0.88,
+    "latency_ms": 254,
+    "requests": 1301
+  },
+  {
+    "service": "checkout-service",
+    "timestamp": "2026-12-16T05:49:00Z",
+    "error_rate_pct": 1.0,
+    "latency_ms": 220,
+    "requests": 979
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-15T23:49:00Z",
+    "error_rate_pct": 0.47,
+    "latency_ms": 150,
+    "requests": 929
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-15T23:54:00Z",
+    "error_rate_pct": 0.82,
+    "latency_ms": 195,
+    "requests": 1282
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-15T23:59:00Z",
+    "error_rate_pct": 0.58,
+    "latency_ms": 127,
+    "requests": 1144
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:04:00Z",
+    "error_rate_pct": 0.75,
+    "latency_ms": 239,
+    "requests": 980
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:09:00Z",
+    "error_rate_pct": 0.35,
+    "latency_ms": 191,
+    "requests": 1335
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:14:00Z",
+    "error_rate_pct": 0.47,
+    "latency_ms": 203,
+    "requests": 1245
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:19:00Z",
+    "error_rate_pct": 1.08,
+    "latency_ms": 176,
+    "requests": 1382
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:24:00Z",
+    "error_rate_pct": 1.1,
+    "latency_ms": 154,
+    "requests": 1204
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:29:00Z",
+    "error_rate_pct": 0.34,
+    "latency_ms": 131,
+    "requests": 1236
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:34:00Z",
+    "error_rate_pct": 0.83,
+    "latency_ms": 193,
+    "requests": 1378
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:39:00Z",
+    "error_rate_pct": 0.53,
+    "latency_ms": 213,
+    "requests": 1060
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:44:00Z",
+    "error_rate_pct": 0.51,
+    "latency_ms": 175,
+    "requests": 1243
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:49:00Z",
+    "error_rate_pct": 0.88,
+    "latency_ms": 184,
+    "requests": 1375
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:54:00Z",
+    "error_rate_pct": 0.98,
+    "latency_ms": 130,
+    "requests": 1134
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T00:59:00Z",
+    "error_rate_pct": 0.86,
+    "latency_ms": 198,
+    "requests": 951
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:04:00Z",
+    "error_rate_pct": 0.37,
+    "latency_ms": 149,
+    "requests": 1035
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:09:00Z",
+    "error_rate_pct": 0.42,
+    "latency_ms": 168,
+    "requests": 935
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:14:00Z",
+    "error_rate_pct": 1.09,
+    "latency_ms": 171,
+    "requests": 980
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:19:00Z",
+    "error_rate_pct": 0.69,
+    "latency_ms": 196,
+    "requests": 1054
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:24:00Z",
+    "error_rate_pct": 0.85,
+    "latency_ms": 258,
+    "requests": 1234
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:29:00Z",
+    "error_rate_pct": 0.78,
+    "latency_ms": 213,
+    "requests": 1183
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:34:00Z",
+    "error_rate_pct": 0.57,
+    "latency_ms": 212,
+    "requests": 1380
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:39:00Z",
+    "error_rate_pct": 1.09,
+    "latency_ms": 157,
+    "requests": 1355
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:44:00Z",
+    "error_rate_pct": 0.4,
+    "latency_ms": 197,
+    "requests": 1039
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:49:00Z",
+    "error_rate_pct": 0.55,
+    "latency_ms": 149,
+    "requests": 1075
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:54:00Z",
+    "error_rate_pct": 0.48,
+    "latency_ms": 208,
+    "requests": 1035
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T01:59:00Z",
+    "error_rate_pct": 0.75,
+    "latency_ms": 155,
+    "requests": 1364
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:04:00Z",
+    "error_rate_pct": 1.06,
+    "latency_ms": 132,
+    "requests": 1116
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:09:00Z",
+    "error_rate_pct": 1.05,
+    "latency_ms": 126,
+    "requests": 1070
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:14:00Z",
+    "error_rate_pct": 0.99,
+    "latency_ms": 209,
+    "requests": 1034
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:19:00Z",
+    "error_rate_pct": 0.45,
+    "latency_ms": 181,
+    "requests": 1261
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:24:00Z",
+    "error_rate_pct": 0.68,
+    "latency_ms": 121,
+    "requests": 938
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:29:00Z",
+    "error_rate_pct": 1.15,
+    "latency_ms": 216,
+    "requests": 976
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:34:00Z",
+    "error_rate_pct": 0.79,
+    "latency_ms": 236,
+    "requests": 1198
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:39:00Z",
+    "error_rate_pct": 0.8,
+    "latency_ms": 180,
+    "requests": 921
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:44:00Z",
+    "error_rate_pct": 0.58,
+    "latency_ms": 245,
+    "requests": 1307
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:49:00Z",
+    "error_rate_pct": 1.17,
+    "latency_ms": 125,
+    "requests": 1083
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:54:00Z",
+    "error_rate_pct": 0.49,
+    "latency_ms": 154,
+    "requests": 952
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T02:59:00Z",
+    "error_rate_pct": 0.62,
+    "latency_ms": 198,
+    "requests": 1347
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:04:00Z",
+    "error_rate_pct": 0.67,
+    "latency_ms": 206,
+    "requests": 979
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:09:00Z",
+    "error_rate_pct": 1.13,
+    "latency_ms": 153,
+    "requests": 983
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:14:00Z",
+    "error_rate_pct": 1.18,
+    "latency_ms": 233,
+    "requests": 1351
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:19:00Z",
+    "error_rate_pct": 0.67,
+    "latency_ms": 145,
+    "requests": 1373
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:24:00Z",
+    "error_rate_pct": 0.6,
+    "latency_ms": 250,
+    "requests": 1310
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:29:00Z",
+    "error_rate_pct": 0.9,
+    "latency_ms": 222,
+    "requests": 1027
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:34:00Z",
+    "error_rate_pct": 0.54,
+    "latency_ms": 230,
+    "requests": 955
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:39:00Z",
+    "error_rate_pct": 0.64,
+    "latency_ms": 125,
+    "requests": 1140
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:44:00Z",
+    "error_rate_pct": 0.5,
+    "latency_ms": 234,
+    "requests": 1135
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:49:00Z",
+    "error_rate_pct": 0.61,
+    "latency_ms": 234,
+    "requests": 1346
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:54:00Z",
+    "error_rate_pct": 0.5,
+    "latency_ms": 123,
+    "requests": 998
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T03:59:00Z",
+    "error_rate_pct": 0.66,
+    "latency_ms": 159,
+    "requests": 935
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:04:00Z",
+    "error_rate_pct": 1.17,
+    "latency_ms": 159,
+    "requests": 1228
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:09:00Z",
+    "error_rate_pct": 0.76,
+    "latency_ms": 215,
+    "requests": 1331
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:14:00Z",
+    "error_rate_pct": 0.78,
+    "latency_ms": 251,
+    "requests": 959
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:19:00Z",
+    "error_rate_pct": 1.09,
+    "latency_ms": 156,
+    "requests": 1197
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:24:00Z",
+    "error_rate_pct": 16.12,
+    "latency_ms": 337,
+    "requests": 1122
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:29:00Z",
+    "error_rate_pct": 20.29,
+    "latency_ms": 452,
+    "requests": 1161
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:34:00Z",
+    "error_rate_pct": 21.2,
+    "latency_ms": 366,
+    "requests": 922
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:39:00Z",
+    "error_rate_pct": 14.01,
+    "latency_ms": 623,
+    "requests": 1175
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:44:00Z",
+    "error_rate_pct": 21.52,
+    "latency_ms": 557,
+    "requests": 1000
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:49:00Z",
+    "error_rate_pct": 14.56,
+    "latency_ms": 532,
+    "requests": 1069
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:54:00Z",
+    "error_rate_pct": 19.31,
+    "latency_ms": 343,
+    "requests": 1360
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T04:59:00Z",
+    "error_rate_pct": 16.47,
+    "latency_ms": 442,
+    "requests": 1106
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:04:00Z",
+    "error_rate_pct": 18.44,
+    "latency_ms": 367,
+    "requests": 1240
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:09:00Z",
+    "error_rate_pct": 19.42,
+    "latency_ms": 615,
+    "requests": 1215
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:14:00Z",
+    "error_rate_pct": 17.25,
+    "latency_ms": 591,
+    "requests": 1055
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:19:00Z",
+    "error_rate_pct": 17.44,
+    "latency_ms": 502,
+    "requests": 1235
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:24:00Z",
+    "error_rate_pct": 17.53,
+    "latency_ms": 536,
+    "requests": 1161
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:29:00Z",
+    "error_rate_pct": 21.21,
+    "latency_ms": 578,
+    "requests": 986
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:34:00Z",
+    "error_rate_pct": 16.27,
+    "latency_ms": 532,
+    "requests": 1217
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:39:00Z",
+    "error_rate_pct": 20.55,
+    "latency_ms": 562,
+    "requests": 1244
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:44:00Z",
+    "error_rate_pct": 20.45,
+    "latency_ms": 351,
+    "requests": 923
+  },
+  {
+    "service": "payment-gateway",
+    "timestamp": "2026-12-16T05:49:00Z",
+    "error_rate_pct": 17.8,
+    "latency_ms": 597,
+    "requests": 937
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-15T23:49:00Z",
+    "error_rate_pct": 0.61,
+    "latency_ms": 244,
+    "requests": 1194
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-15T23:54:00Z",
+    "error_rate_pct": 0.37,
+    "latency_ms": 217,
+    "requests": 1153
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-15T23:59:00Z",
+    "error_rate_pct": 0.56,
+    "latency_ms": 140,
+    "requests": 1252
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:04:00Z",
+    "error_rate_pct": 0.2,
+    "latency_ms": 225,
+    "requests": 1294
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:09:00Z",
+    "error_rate_pct": 1.0,
+    "latency_ms": 228,
+    "requests": 1012
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:14:00Z",
+    "error_rate_pct": 0.36,
+    "latency_ms": 254,
+    "requests": 1165
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:19:00Z",
+    "error_rate_pct": 0.62,
+    "latency_ms": 198,
+    "requests": 1369
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:24:00Z",
+    "error_rate_pct": 0.96,
+    "latency_ms": 183,
+    "requests": 1310
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:29:00Z",
+    "error_rate_pct": 0.62,
+    "latency_ms": 194,
+    "requests": 1186
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:34:00Z",
+    "error_rate_pct": 0.74,
+    "latency_ms": 253,
+    "requests": 1356
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:39:00Z",
+    "error_rate_pct": 0.6,
+    "latency_ms": 234,
+    "requests": 1356
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:44:00Z",
+    "error_rate_pct": 0.65,
+    "latency_ms": 236,
+    "requests": 1180
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:49:00Z",
+    "error_rate_pct": 0.6,
+    "latency_ms": 142,
+    "requests": 1341
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:54:00Z",
+    "error_rate_pct": 0.63,
+    "latency_ms": 156,
+    "requests": 1026
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T00:59:00Z",
+    "error_rate_pct": 0.96,
+    "latency_ms": 158,
+    "requests": 1298
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:04:00Z",
+    "error_rate_pct": 0.67,
+    "latency_ms": 207,
+    "requests": 1040
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:09:00Z",
+    "error_rate_pct": 0.6,
+    "latency_ms": 219,
+    "requests": 1020
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:14:00Z",
+    "error_rate_pct": 0.44,
+    "latency_ms": 164,
+    "requests": 1176
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:19:00Z",
+    "error_rate_pct": 0.27,
+    "latency_ms": 141,
+    "requests": 1096
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:24:00Z",
+    "error_rate_pct": 0.82,
+    "latency_ms": 218,
+    "requests": 932
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:29:00Z",
+    "error_rate_pct": 0.57,
+    "latency_ms": 166,
+    "requests": 1138
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:34:00Z",
+    "error_rate_pct": 0.57,
+    "latency_ms": 148,
+    "requests": 1115
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:39:00Z",
+    "error_rate_pct": 0.55,
+    "latency_ms": 227,
+    "requests": 1384
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:44:00Z",
+    "error_rate_pct": 0.83,
+    "latency_ms": 239,
+    "requests": 1291
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:49:00Z",
+    "error_rate_pct": 0.72,
+    "latency_ms": 186,
+    "requests": 1382
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:54:00Z",
+    "error_rate_pct": 0.52,
+    "latency_ms": 225,
+    "requests": 1336
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T01:59:00Z",
+    "error_rate_pct": 1.0,
+    "latency_ms": 237,
+    "requests": 1175
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:04:00Z",
+    "error_rate_pct": 0.87,
+    "latency_ms": 196,
+    "requests": 1208
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:09:00Z",
+    "error_rate_pct": 1.01,
+    "latency_ms": 188,
+    "requests": 1039
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:14:00Z",
+    "error_rate_pct": 0.59,
+    "latency_ms": 124,
+    "requests": 1072
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:19:00Z",
+    "error_rate_pct": 0.8,
+    "latency_ms": 231,
+    "requests": 1270
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:24:00Z",
+    "error_rate_pct": 0.35,
+    "latency_ms": 185,
+    "requests": 965
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:29:00Z",
+    "error_rate_pct": 1.08,
+    "latency_ms": 194,
+    "requests": 1364
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:34:00Z",
+    "error_rate_pct": 0.55,
+    "latency_ms": 199,
+    "requests": 913
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:39:00Z",
+    "error_rate_pct": 0.28,
+    "latency_ms": 180,
+    "requests": 1343
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:44:00Z",
+    "error_rate_pct": 0.62,
+    "latency_ms": 127,
+    "requests": 1094
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:49:00Z",
+    "error_rate_pct": 0.49,
+    "latency_ms": 183,
+    "requests": 1072
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:54:00Z",
+    "error_rate_pct": 0.89,
+    "latency_ms": 173,
+    "requests": 1285
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T02:59:00Z",
+    "error_rate_pct": 1.06,
+    "latency_ms": 179,
+    "requests": 1327
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:04:00Z",
+    "error_rate_pct": 0.27,
+    "latency_ms": 122,
+    "requests": 1176
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:09:00Z",
+    "error_rate_pct": 0.25,
+    "latency_ms": 253,
+    "requests": 1014
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:14:00Z",
+    "error_rate_pct": 0.79,
+    "latency_ms": 229,
+    "requests": 1233
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:19:00Z",
+    "error_rate_pct": 0.24,
+    "latency_ms": 124,
+    "requests": 1026
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:24:00Z",
+    "error_rate_pct": 0.38,
+    "latency_ms": 122,
+    "requests": 978
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:29:00Z",
+    "error_rate_pct": 0.41,
+    "latency_ms": 186,
+    "requests": 958
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:34:00Z",
+    "error_rate_pct": 0.71,
+    "latency_ms": 150,
+    "requests": 1258
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:39:00Z",
+    "error_rate_pct": 0.43,
+    "latency_ms": 171,
+    "requests": 1210
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:44:00Z",
+    "error_rate_pct": 0.75,
+    "latency_ms": 224,
+    "requests": 958
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:49:00Z",
+    "error_rate_pct": 0.9,
+    "latency_ms": 142,
+    "requests": 1059
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:54:00Z",
+    "error_rate_pct": 0.3,
+    "latency_ms": 123,
+    "requests": 1059
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T03:59:00Z",
+    "error_rate_pct": 0.72,
+    "latency_ms": 247,
+    "requests": 1092
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:04:00Z",
+    "error_rate_pct": 0.56,
+    "latency_ms": 220,
+    "requests": 938
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:09:00Z",
+    "error_rate_pct": 0.73,
+    "latency_ms": 236,
+    "requests": 1024
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:14:00Z",
+    "error_rate_pct": 0.29,
+    "latency_ms": 228,
+    "requests": 1335
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:19:00Z",
+    "error_rate_pct": 0.82,
+    "latency_ms": 232,
+    "requests": 1307
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:24:00Z",
+    "error_rate_pct": 1.09,
+    "latency_ms": 229,
+    "requests": 1077
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:29:00Z",
+    "error_rate_pct": 0.68,
+    "latency_ms": 212,
+    "requests": 935
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:34:00Z",
+    "error_rate_pct": 0.66,
+    "latency_ms": 167,
+    "requests": 1334
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:39:00Z",
+    "error_rate_pct": 0.58,
+    "latency_ms": 188,
+    "requests": 1121
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:44:00Z",
+    "error_rate_pct": 1.06,
+    "latency_ms": 208,
+    "requests": 1324
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:49:00Z",
+    "error_rate_pct": 0.61,
+    "latency_ms": 141,
+    "requests": 990
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:54:00Z",
+    "error_rate_pct": 0.86,
+    "latency_ms": 255,
+    "requests": 1038
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T04:59:00Z",
+    "error_rate_pct": 0.75,
+    "latency_ms": 248,
+    "requests": 1296
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T05:04:00Z",
+    "error_rate_pct": 0.64,
+    "latency_ms": 180,
+    "requests": 1274
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T05:09:00Z",
+    "error_rate_pct": 0.73,
+    "latency_ms": 165,
+    "requests": 1025
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T05:14:00Z",
+    "error_rate_pct": 0.95,
+    "latency_ms": 132,
+    "requests": 1351
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T05:19:00Z",
+    "error_rate_pct": 0.61,
+    "latency_ms": 225,
+    "requests": 1191
+  },
+  {
+    "service": "order-tracking",
+    "timestamp": "2026-12-16T05:24:00Z",
+    "error_rate_pct": 0.75,
+    "latency_ms": 173,
+    "requests": 914
+  }
+]

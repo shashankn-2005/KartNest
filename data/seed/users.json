@@ -1,0 +1,20 @@
+[
+  {
+    "username": "agent1",
+    "password": "agent123",
+    "role": "agent",
+    "name": "Asha Rao"
+  },
+  {
+    "username": "agent2",
+    "password": "agent123",
+    "role": "agent",
+    "name": "Ravi Menon"
+  },
+  {
+    "username": "manager1",
+    "password": "manager123",
+    "role": "manager",
+    "name": "Meera Iyer"
+  }
+]

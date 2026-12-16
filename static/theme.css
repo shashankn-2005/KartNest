@@ -1,0 +1,165 @@
+/* KartNest Copilot — "Midnight Indigo" theme (loads after style.css; class names unchanged) */
+:root{
+  --bg:#F3F2FA;--surface:#fff;--surface2:#F8F7FD;--ink:#16143A;--ink2:#443F72;--mut:#837FA8;--line:#E3E1F3;--line2:#EEEDF8;
+  --rail:#15123F;--rail2:#221E5A;--rail-ink:#C9C6F0;--acc:#5B4BFF;--acc-ink:#fff;--acc-soft:#E8E5FF;
+  --gold:#FF7A59;--gold-soft:#FFE9E2;--red:#E5384F;--red-soft:#FFE3E7;--amb:#D98A00;--amb-soft:#FFF0CF;--grn:#12A375;--grn-soft:#D9F6EA;
+  --sh1:0 1px 2px rgba(22,20,58,.06),0 0 0 1px rgba(91,75,255,.04);--sh2:0 18px 40px -16px rgba(60,45,200,.35),0 2px 8px rgba(22,20,58,.06);
+  --r-card:20px;--r-ctl:12px;--r-tile:18px;
+  --f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--f-body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
+}
+:root[data-theme=dark]{
+  --bg:#0C0B22;--surface:#15133A;--surface2:#1B1948;--ink:#ECEBFF;--ink2:#BDBAEA;--mut:#8886B8;--line:#2A2766;--line2:#211F55;
+  --rail:#08071A;--rail2:#17154A;--rail-ink:#AFADDF;--acc:#8B7FFF;--acc-ink:#0C0B22;--acc-soft:#26226B;
+  --gold:#FF9378;--gold-soft:#42221B;--red:#FF6B7F;--red-soft:#451827;--amb:#FFC159;--amb-soft:#3D2C0C;--grn:#4FE0AE;--grn-soft:#0F3B2E;
+  --sh1:0 1px 2px rgba(0,0,0,.45);--sh2:0 20px 44px -16px rgba(0,0,0,.75);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#0C0B22;--surface:#15133A;--surface2:#1B1948;--ink:#ECEBFF;--ink2:#BDBAEA;--mut:#8886B8;--line:#2A2766;--line2:#211F55;
+  --rail:#08071A;--rail2:#17154A;--rail-ink:#AFADDF;--acc:#8B7FFF;--acc-ink:#0C0B22;--acc-soft:#26226B;
+  --gold:#FF9378;--gold-soft:#42221B;--red:#FF6B7F;--red-soft:#451827;--amb:#FFC159;--amb-soft:#3D2C0C;--grn:#4FE0AE;--grn-soft:#0F3B2E;
+  --sh1:0 1px 2px rgba(0,0,0,.45);--sh2:0 20px 44px -16px rgba(0,0,0,.75);}}
+
+body{background:
+  radial-gradient(900px 480px at 85% -8%,rgba(91,75,255,.13),transparent 60%),
+  radial-gradient(700px 420px at -5% 105%,rgba(255,122,89,.10),transparent 60%),var(--bg);
+  background-attachment:fixed;letter-spacing:.005em}
+:root[data-theme=dark] body{background:
+  radial-gradient(900px 480px at 85% -8%,rgba(139,127,255,.16),transparent 60%),
+  radial-gradient(700px 420px at -5% 105%,rgba(255,147,120,.08),transparent 60%),var(--bg);background-attachment:fixed}
+
+/* rail */
+.rail{background:linear-gradient(180deg,#1B1750 0%,#15123F 55%,#110F33 100%);border-right:1px solid rgba(255,255,255,.05)}
+.logo{background:linear-gradient(135deg,#5B4BFF,#8F6BFF);box-shadow:0 8px 20px -6px rgba(91,75,255,.7)}
+.logo svg{stroke:#fff}
+.brand b{letter-spacing:-.02em}
+.nav button{border-radius:14px;padding:11px 13px}
+.nav button.on{background:linear-gradient(90deg,rgba(139,127,255,.28),rgba(139,127,255,.08));box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.nav button.on::before{background:var(--gold);width:4px;left:-14px}
+.nav .count{background:var(--gold);color:#fff}
+.avatar{background:linear-gradient(135deg,#FF7A59,#FF5E8A);color:#fff}
+.who{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+
+/* page heads */
+.page-head h2{font-weight:800;letter-spacing:-.03em}
+
+/* surfaces */
+.card,.glass-card{border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh1)}
+.card:hover,.glass-card:hover{box-shadow:var(--sh2)}
+.tile{border-radius:var(--r-tile);border:1px solid var(--line);background:linear-gradient(160deg,var(--surface),var(--surface2))}
+.tile.t-red{background:linear-gradient(160deg,var(--red-soft),var(--surface));border-color:transparent}
+.tile.t-warn{background:linear-gradient(160deg,var(--amb-soft),var(--surface));border-color:transparent}
+
+/* buttons */
+.btn{background:linear-gradient(135deg,#5B4BFF,#7A5CFF);color:#fff;box-shadow:0 8px 18px -8px rgba(91,75,255,.8);border-radius:var(--r-ctl)}
+.btn:hover{filter:brightness(1.07)}
+.btn.sec{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btn.sec:hover{background:var(--acc-soft);color:var(--acc)}
+.btn.gold{background:linear-gradient(135deg,#FF7A59,#FF5E8A);color:#fff;box-shadow:0 8px 18px -8px rgba(255,94,138,.8)}
+:root[data-theme=dark] .btn{color:#0C0B22}
+
+/* pills & states */
+.pill{border-radius:99px;font-weight:600}
+.pill.ai{background:linear-gradient(135deg,var(--acc-soft),var(--gold-soft));color:var(--acc)}
+
+/* tables */
+.tbl-wrap{border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface);overflow:auto}
+table tbody tr{transition:background .15s}
+table tbody tr:hover{background:var(--acc-soft)}
+table thead th{background:var(--surface2);color:var(--ink2);font-weight:600}
+
+/* inputs */
+input,select,textarea{border-radius:var(--r-ctl);border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:box-shadow .2s,border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px var(--acc-soft)}
+:focus-visible{outline:2.5px solid var(--acc)}
+
+/* sign-in */
+.signin{background:
+  radial-gradient(700px 500px at 20% 10%,rgba(139,127,255,.45),transparent 60%),
+  radial-gradient(600px 500px at 90% 90%,rgba(255,122,89,.35),transparent 60%),#15123F}
+.signin .card,.signin .glass-card{border-radius:26px;box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
+
+/* chat / AI bits */
+.bubble{border-radius:18px}
+.verdict{border-radius:var(--r-tile)}
+.cite{background:var(--acc-soft);color:var(--acc);border-radius:8px}
+.banner.warn{border-radius:14px;background:linear-gradient(90deg,var(--amb-soft),var(--surface));border:1px solid var(--line)}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- Overview: clickable KPI and service cards ---- */
+.ov-hide{display:none!important}
+button.dash-kpi{all:unset;box-sizing:border-box;width:100%;display:flex;gap:13px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:17px;background:color-mix(in srgb,var(--surface) 84%,transparent);backdrop-filter:blur(16px);box-shadow:var(--sh1);cursor:pointer;position:relative;transition:transform .22s var(--ease),box-shadow .22s,border-color .22s}
+button.dash-kpi:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:var(--sh2)}
+button.dash-kpi:active{transform:scale(.98)}
+button.dash-kpi:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px}
+.kpi-go{margin-left:auto;font-style:normal;color:var(--mut);opacity:0;transform:translateX(-6px);transition:opacity .2s,transform .2s}
+.kpi-go svg{transform:rotate(180deg)}
+button.dash-kpi:hover .kpi-go,button.dash-kpi:focus-visible .kpi-go{opacity:1;transform:none;color:var(--acc)}
+.service-card{cursor:pointer;position:relative;transition:transform .22s var(--ease),box-shadow .22s,border-color .22s}
+.service-card:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:var(--sh2)}
+.service-card.on{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft),var(--sh2)}
+.service-card>small{display:block;margin-top:14px}
+.section-title.row{align-items:flex-end}
+.series.solo{grid-template-columns:1fr;gap:4px}
+.series.solo .dash-line{height:150px}
+
+/* ================= Sign-in: one unified screen ================= */
+.auth{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative;overflow:hidden;
+  background:radial-gradient(900px 560px at 12% 8%,rgba(91,75,255,.24),transparent 60%),radial-gradient(800px 560px at 90% 94%,rgba(255,122,89,.17),transparent 60%),var(--bg)}
+.auth .beat{bottom:8vh;opacity:.5}
+.auth-card{position:relative;z-index:1;width:min(420px,100%);padding:34px 34px 30px;border-radius:26px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(18px);box-shadow:var(--sh2);animation:authin .5s var(--ease)}
+@keyframes authin{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.auth-card.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.auth-brand{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.auth-brand b{display:block;font:800 21px/1.05 var(--f-display);color:var(--ink);letter-spacing:-.02em}
+.auth-brand span{font-size:12.5px;color:var(--mut)}
+.auth-card h2{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:0 0 6px}
+.auth-sub{margin:0 0 6px;color:var(--ink2)}
+.auth-card input{padding:12px 14px}
+.pw{position:relative}.pw input{padding-right:48px}
+.pw button{all:unset;box-sizing:border-box;position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:grid;place-items:center;border-radius:10px;cursor:pointer;color:var(--mut);transition:background .18s,color .18s}
+.pw button:hover{background:var(--acc-soft);color:var(--acc)}
+.pw button:focus-visible{outline:2.5px solid var(--acc)}
+.auth-btn{width:100%;margin-top:6px;padding:13px;font-size:15px}
+.auth-theme{position:absolute;top:18px;right:18px;z-index:2}
+
+/* ================= Dark mode readability ================= */
+:root[data-theme=dark]{color-scheme:dark;--mut:#A9A6DA;--ink2:#D0CDF5;--line:#38358A;--line2:#2B2870;--rail-ink:#C9C7F0}
+:root[data-theme=light]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--mut:#A9A6DA;--ink2:#D0CDF5;--line:#38358A;--line2:#2B2870;--rail-ink:#C9C7F0}}
+/* buttons had dark text forced on every variant in dark mode, so secondary buttons were unreadable */
+:root[data-theme=dark] .btn{color:#fff}
+:root[data-theme=dark] .btn.sec{color:var(--ink)}
+:root[data-theme=dark] .btn.sec:hover{color:var(--acc)}
+:root[data-theme=dark] .btn.gold{color:#2B0F06}
+::placeholder{color:var(--mut);opacity:1}
+select option{background:var(--surface);color:var(--ink)}
+input:-webkit-autofill,input:-webkit-autofill:focus{-webkit-text-fill-color:var(--ink);caret-color:var(--ink);box-shadow:0 0 0 1000px var(--surface) inset;transition:background-color 9999s}
+.cite{color:var(--ink)}.cite summary b{color:var(--acc)}
+
+/* ================= Sign-in: intro on the left, card on the right ================= */
+.auth{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,80px);padding:28px clamp(20px,6vw,96px)}
+.auth-card{justify-self:end}
+.auth-intro{position:relative;z-index:1;justify-self:start;max-width:560px;animation:authin .5s .08s var(--ease) both}
+.auth-intro h1{font:800 clamp(34px,4.4vw,58px)/1.03 var(--f-display);letter-spacing:-.03em;margin:0}
+.auth-intro h1 span{color:var(--acc)}
+.auth-intro>p{margin:18px 0 0;max-width:46ch;font-size:17px;color:var(--ink2)}
+@media(max-width:900px){
+  .auth{grid-template-columns:1fr;gap:30px;padding:72px 16px 28px;align-content:center}
+  .auth-card{order:-1;justify-self:center}
+  .auth-intro{justify-self:center}
+  .auth-intro h1{font-size:30px}
+  }
+
+/* heartbeat line sits at the very bottom so it never crosses the text or the card */
+.auth{padding-bottom:150px}
+.auth .beat{bottom:0;height:110px;opacity:.5}
+
+/* service-card sparkline + demo clock */
+.spark{margin:12px 0 -2px}.spark .dash-line{width:100%;height:46px;display:block}.spark .chart-empty{font-size:12px;color:var(--mut);padding:10px 0}
+.pill.clock{align-self:flex-start;white-space:nowrap}.pill.clock svg{width:14px;height:14px}
+
+/* customer history popup */
+.modal.wide{width:min(860px,100%);max-height:86vh;overflow:auto}.modal.wide .row.between{justify-content:space-between;align-items:center}
+.modal.wide p{margin:0 0 14px}.modal.wide td{vertical-align:top}.modal.wide .tbl-wrap{max-height:56vh;overflow:auto}
